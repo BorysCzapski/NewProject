@@ -4,8 +4,20 @@
     {
       "name": "phoenix-dev",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["run", "dev"],
+      "runtimeArgs": [
+        "run",
+        "dev"
+      ],
       "port": 3000
+    },
+    {
+      "name": "polski-matura",
+      "runtimeExecutable": "/bin/zsh",
+      "runtimeArgs": [
+        "-c",
+        "export PATH=/opt/homebrew/bin:$PATH; cd polski_matura && PORT=4000 mix phx.server"
+      ],
+      "port": 4000
     }
   ]
 }
