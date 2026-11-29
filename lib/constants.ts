@@ -211,6 +211,7 @@ export const ACTIVITY_TYPES = {
   GEOGRAFIA: "geografia",
   ALGORYTMY: "algorytmy",
   GITARA: "gitara",
+  SPEAKING: "speaking",
 } as const;
 export type ActivityType = (typeof ACTIVITY_TYPES)[keyof typeof ACTIVITY_TYPES];
 
