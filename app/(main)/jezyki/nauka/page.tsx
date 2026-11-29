@@ -4,7 +4,7 @@
 // pages live under app/(main)/nauka/<module>/.
 // ============================================================================
 import Link from "next/link";
-import { Map, Layers, BookOpen, GraduationCap, PenLine, Headphones, Type, BookMarked } from "lucide-react";
+import { Map, Layers, BookOpen, GraduationCap, PenLine, Headphones, Type, BookMarked, Mic } from "lucide-react";
 import { requireProfile } from "@/lib/auth/get-profile";
 import { PageHeader } from "@/components/layout/page-header";
 import { Card, CardDescription, CardTitle } from "@/components/ui/card";
@@ -20,6 +20,12 @@ const MODULES = [
     label: "Fiszki",
     description: "Wybierz materiał, a potem tryb: znaczenia, pisownia, wpisywanie, quiz, łączenie",
     icon: Layers,
+  },
+  {
+    href: "/jezyki/nauka/rozmowa",
+    label: "Rozmowa",
+    description: "Rozmawiaj z AI głosem: poprawia błędy i odwołuje się do Twojej lekcji",
+    icon: Mic,
   },
   {
     href: "/jezyki/nauka/sciezka",

@@ -13,6 +13,23 @@ lekcjami, czytanie i pisanie oceniane przez AI, tłumaczenie piosenek, słuchani
 (YouTube), gra „łączenie tłumaczeń", prace domowe z panelem admina, kalendarz i streaki,
 a dla rosyjskiego — wprowadzenie do cyrylicy i ekranowa klawiatura.
 
+**Rozmowa** (`/jezyki/nauka/rozmowa`) to głosowa rozmowa z AI, tura po turze: dotykasz mikrofonu, mówisz,
+dotykasz ponownie. Nagranie (MediaRecorder) leci do `POST /api/conversation/turn`, gdzie **Whisper na Groq**
+(`whisper-large-v3-turbo`, `lib/ai.ts → transcribeAudio`) zamienia je na tekst — język zostawiony na
+autodetekcję, bo uczeń miesza polski z angielskim w jednym zdaniu — a ten sam model co reszta AI
+(`lib/conversation/turn.ts`) odpowiada krótko w języku nauki, polskie wskazówki dokłada w osobnych segmentach
+(`lang: "pl"`) i zwraca 0–2 poprawki błędów (prompt zabrania wymyślania błędów na siłę). AI odwołuje się do
+bieżącego etapu Ścieżki nauki (tytuł, gramatyka, ok. 14 słówek z kategorii) albo prowadzi scenkę (restauracja,
+podróż, rozmowa o pracę). Odpowiedź czytana jest **głosem systemowym urządzenia** (Web Speech API, osobny głos
+dla języka nauki i polskiego; gdy urządzenie nie ma głosu danego języka, ta część jest tylko tekstem), a
+mikrofon można zastąpić pisaniem. Ocenia **tekst, nie wymowę** — wymowy z transkrypcji nie da się ocenić.
+Rozmowa nie jest zapisywana w bazie (bez migracji); na koniec jeden wpis aktywności `speaking`
+(`finishConversation`) i podsumowanie poprawek. Koszt: jedna transkrypcja + jedno wywołanie modelu na turę.
+Silnik głosu jest wymienny (STT w `lib/ai.ts`, TTS w `components/conversation/use-speech.ts`) — np. pod
+Gemini TTS/Live API, które wymagają osobnego klucza z AI Studio (subskrypcja Gemini Plus go nie daje).
+Czysta logika (walidacja odpowiedzi, dzielenie na wypowiedzi, wybór głosu/formatu, filtr „ciszy" Whispera):
+`lib/conversation/core.ts`.
+
 **Menu „Fiszki"** (`/jezyki/fiszki`) to jedyne wejście do ćwiczeń słówek w Linguo: najpierw wybierasz
 **materiał**, potem **tryb**. Materiały: talie leksykonu (EF, czasowniki frazowe, „Business English" — tylko
 angielski) i „Słownictwo wg poziomu" (A1–B2, wszystkie języki). Tryby w dwóch grupach: *z powtórkami*

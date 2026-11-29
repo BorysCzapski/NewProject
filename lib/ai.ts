@@ -141,6 +141,31 @@ export async function askAIForJSON<T>(params: {
   }
 }
 
+// ----------------------------------------------------------------------------
+// Speech-to-text (Whisper on Groq). Used by the voice conversation in Linguo.
+// Language is left to auto-detection on purpose: the learner mixes Polish and
+// the target language in one sentence, and forcing one language would make
+// Whisper "translate" the other into it.
+// ----------------------------------------------------------------------------
+const TRANSCRIPTION_MODEL = cleanEnv(process.env.GROQ_STT_MODEL) || "whisper-large-v3-turbo";
+
+export async function transcribeAudio(file: File, options: { prompt?: string } = {}): Promise<string> {
+  const groq = getClient();
+  try {
+    const result = await groq.audio.transcriptions.create({
+      file,
+      model: TRANSCRIPTION_MODEL,
+      response_format: "json",
+      temperature: 0,
+      ...(options.prompt ? { prompt: options.prompt } : {}),
+    });
+    return String(result.text ?? "").trim();
+  } catch (err) {
+    console.error("[ai] Groq transcription failed:", err);
+    throw err;
+  }
+}
+
 /** Plain free-text completion, for the rare case structured output isn't needed. */
 export async function askAI(params: {
   system: string;
