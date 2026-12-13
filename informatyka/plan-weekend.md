@@ -34,20 +34,31 @@ Materiały: [python-od-zera.md](python-od-zera.md), [sciaga-access.md](sciaga-ac
 | 17:00–18:00 | powtórka tego, co nie wyszło. Przepisz z pamięci szablon z punktu 2 ściągi |
 | 19:00–20:30 | **Matematyka: prawdopodobieństwo i kombinatoryka** (`../matematyka/plan-i-sciaga-rozszerzenie.md`) |
 
-## Niedziela: próba generalna + matematyka
+## Niedziela: zadania + matematyka
+Stan po sobocie: Python 2025 zad. 2.1, 2.2, 3.1, 3.2, 3.3 zrobione samodzielnie ✅. Rano msza i siłownia, w domu ok. 12:00.
+
 | Godz. | Co |
 |---|---|
-| 10:00–13:30 | **Pełny arkusz na czas (210 min)**. Weź ten, którego programowania najmniej pamiętasz. Kolejność: Excel → Access → łatwe podpunkty programowania → kartka → reszta |
-| 13:30–14:30 | przerwa |
-| 14:30–15:30 | omówienie błędów, poprawki w ściągach |
-| 16:00–17:30 | **matematyka: geometria analityczna** |
-| 17:30–19:00 | **matematyka: planimetria + ostrosłup prawidłowy** |
-| 21:30 | spać. Wyspany zrobisz więcej niż po nocy z kodem |
+| 12:00–13:00 | obiad, odpoczynek |
+| 13:00–14:00 | **2025 zad. 3.4** (numery z najmniejszą liczbą różnych cyfr) |
+| 14:00–14:15 | przerwa |
+| 14:15–15:00 | **2025 zad. 2.3** (Kaprekar) |
+| 15:00–15:45 | **Na kartce**: 2025 zad. 1, 4, 5 + teoria prawda/fałsz |
+| 15:45–16:15 | **ściągi Excel i Access**: przegląd, to czego nie pamiętasz, przepisz na kartkę |
+| 16:15–17:00 | przerwa + sprzątanie (lekkie, 30–40 min) |
+| 17:00–18:30 | **matematyka: prawdopodobieństwo i kombinatoryka** |
+| 18:30–19:00 | kolacja |
+| 19:00–20:15 | **matematyka: geometria analityczna** |
+| 20:15–20:30 | przerwa |
+| 20:30–21:30 | **matematyka: planimetria** |
+| 22:30 | spać. Jutro matura z infy |
+
+**Zasada na poślizg:** na 3.4 i 2.3 jest limit czasu. Gdy minie, kończysz i idziesz dalej. Jeśli coś trzeba wyciąć, pierwsze odpada **2.3**. Matmy nie skracamy.
 
 ## Poniedziałek
 - Rano: 15 min przejrzyj `python-od-zera.md` (punkt 2 i 9) i różnice Access–MySQL.
 - **Próbna z informatyki.**
-- Popołudnie i wieczór: **matematyka 3 h** (1 h typowe zadania z mocnych działów, 2 h arkusz rozszerzony na czas), spać o normalnej porze.
+- Popołudnie i wieczór: **matematyka 3 h** (stereometria, powtórka tego, co w niedzielę nie wyszło, kilka zadań z arkusza na czas), spać o normalnej porze.
 - Wtorek: **próbna z matematyki rozszerzonej** (cel 60%).
 
 ## Strategia na samą maturę z informatyki
