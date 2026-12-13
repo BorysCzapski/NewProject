@@ -15,10 +15,79 @@ Do nadrobienia, od najbardziej opłacalnego:
 | sob. wieczór (1,5 h) | prawdopodobieństwo: wzory poniżej + 6–8 zadań z arkuszy CKE |
 | ndz. 16:00–17:30 | geometria analityczna: wzory + 6 zadań |
 | ndz. 17:30–19:00 | planimetria (tw. sinusów, cosinusów, pola) + 1 ostrosłup prawidłowy |
-| pon. po próbnej (3 h) | 1 h: po jednym typowym zadaniu z każdego działu, który umiesz (pochodna, ciąg, parametr, trygonometria, log). 2 h: arkusz rozszerzony na czas albo jego połowa, potem sprawdzenie z kluczem |
-| wt. rano | 10 min: przejrzyj tę ściągę |
+| pon. po próbnej infy | **ok. 5 h według planu w sekcji 7**: każdy mocny dział według schematu z sekcji 0, potem mini-arkusz na czas |
+| wt. rano | 15–20 min: przejrzyj **sekcję 0 (schematy na start)** i wzory z działów do nadrobienia |
 
 Na maturze masz **kartę wzorów CKE**. Część poniższych wzorów tam jest, ale trzeba wiedzieć, kiedy którego użyć.
+
+---
+
+## 0. Schematy na start: działy, które umiesz
+Cel: na maturze **od razu wiedzieć, jak zacząć**. Każdy krok zapisuj w rozwiązaniu, bo punkty są za kolejne etapy, nawet bez końcowego wyniku.
+
+### 0.1 Optymalizacja (najwięcej punktów w jednym zadaniu)
+1. **Zmienna**: oznacz x jako to, co może się zmieniać (bok, długość, czas). Zrób rysunek.
+2. **Zależność**: z warunku zadania (obwód, objętość, pole) wyznacz drugą wielkość przez x.
+3. **Funkcja**: zapisz wielkość do zoptymalizowania jako f(x), tylko od x.
+4. **Dziedzina**: x > 0 i to, co wynika z sytuacji (np. druga długość też > 0). **Za dziedzinę jest osobny punkt!**
+5. **Pochodna** f′(x), przyrównaj do 0, rozwiąż.
+6. **Znak pochodnej** (tabelka albo szkic): rośnie/maleje, czyli jest maksimum albo minimum.
+7. **Odpowiedź**: policz to, o co pytają (często nie x, tylko wymiary albo wartość f).
+
+### 0.2 Pochodna: monotoniczność, ekstrema, styczna
+- Monotoniczność: dziedzina → f′(x) → miejsca zerowe f′ → znak f′ → przedziały (rośnie dla f′ > 0, maleje dla f′ < 0).
+- Ekstrema: tam, gdzie f′ zmienia znak (+ → − to max, − → + to min).
+- **Styczna w punkcie x₀**: y = f′(x₀)(x − x₀) + f(x₀). Gdy styczna ma być równoległa do prostej o współczynniku a: rozwiąż f′(x₀) = a.
+- Pochodna ułamka: (u/v)′ = (u′v − uv′) / v².
+
+### 0.3 Równanie kwadratowe z parametrem m (bardzo częste)
+1. **Warunek, że to jest kwadratowe**: współczynnik przy x² ≠ 0 (jeśli zależy od m).
+2. **Liczba pierwiastków**: Δ > 0 (dwa różne), Δ = 0 (jeden), Δ ≥ 0 (są jakieś).
+3. **Warunek z treści** zapisany przez **wzory Viète'a**: x₁ + x₂ = −b/a, x₁·x₂ = c/a. Przydatne przekształcenia:
+   - x₁² + x₂² = (x₁ + x₂)² − 2x₁x₂
+   - 1/x₁ + 1/x₂ = (x₁ + x₂) / (x₁x₂)
+   - |x₁ − x₂| = √Δ / |a|
+   - x₁³ + x₂³ = (x₁ + x₂)³ − 3x₁x₂(x₁ + x₂)
+   - oba dodatnie: Δ > 0, x₁ + x₂ > 0, x₁x₂ > 0; różnych znaków: x₁x₂ < 0
+4. Rozwiąż każdy warunek osobno, potem **część wspólna** (oś liczbowa).
+5. Odpowiedź: zbiór wartości m.
+
+### 0.4 Wielomiany
+- **Tw. Bézouta**: W(a) = 0 ⟺ (x − a) dzieli W(x). Reszta z dzielenia przez (x − a) to W(a).
+- Reszta z dzielenia przez wielomian stopnia 2 ma postać ax + b. Wstaw pierwiastki dzielnika i ułóż układ równań.
+- Pierwiastki wymierne: p/q, p dzieli wyraz wolny, q dzieli współczynnik przy najwyższej potędze. Sprawdzaj ±1, ±2, …
+- Rozkład: grupowanie wyrazów albo dzielenie przez (x − a) (schemat Hornera).
+- Pierwiastek k-krotny: (x − a)ᵏ jest w rozkładzie. Nierówność wielomianowa: pierwiastki na osi, szkic „wężyka” od prawej z góry (gdy współczynnik wiodący > 0), przy krotności parzystej wykres się odbija.
+
+### 0.5 Trygonometria
+1. Sprowadź do **jednej funkcji** (sin²x + cos²x = 1, tg x = sin x / cos x) albo do iloczynu = 0 (wyłącz przed nawias).
+2. Wzory: sin 2x = 2 sin x cos x, cos 2x = cos²x − sin²x = 1 − 2sin²x = 2cos²x − 1.
+3. Podstawienie t = sin x (albo cos x), **pamiętaj o −1 ≤ t ≤ 1**.
+4. Rozwiązania ogólne: sin x = a → x = x₀ + 2kπ lub x = π − x₀ + 2kπ; cos x = a → x = ±x₀ + 2kπ; tg x = a → x = x₀ + kπ.
+5. Jeśli jest przedział (np. ⟨0, 2π⟩): wypisz konkretne rozwiązania, które do niego wpadają.
+6. Dziedzina: przy tg x jest cos x ≠ 0, przy ułamkach mianownik ≠ 0.
+
+### 0.6 Ciągi
+- Arytmetyczny: aₙ = a₁ + (n−1)r, Sₙ = (a₁ + aₙ)/2 · n. Trzy wyrazy a, b, c: **2b = a + c**.
+- Geometryczny: aₙ = a₁·qⁿ⁻¹, Sₙ = a₁(1 − qⁿ)/(1 − q). Trzy wyrazy: **b² = a·c**.
+- **Szereg geometryczny nieskończony**: S = a₁ / (1 − q), tylko gdy **|q| < 1** (sprawdź ten warunek, jest za niego punkt).
+- Granica ciągu: podziel licznik i mianownik przez najwyższą potęgę n.
+- Typowe zadanie „trzy liczby tworzą ciąg arytmetyczny, a po zmianie geometryczny”: zapisz je jako a − r, a, a + r, ułóż równanie z b² = a·c.
+- Monotoniczność: zbadaj znak aₙ₊₁ − aₙ.
+
+### 0.7 Logarytmy
+1. **Dziedzina najpierw**: liczba logarytmowana > 0, podstawa > 0 i ≠ 1.
+2. Wzory: log(xy) = log x + log y, log(x/y) = log x − log y, log xᵏ = k·log x, zmiana podstawy log_a b = log_c b / log_c a.
+3. Sprowadź do log_a(coś) = log_a(coś) albo log_a(coś) = liczba, wtedy coś = a^liczba.
+4. Nierówność: podstawa > 1 → znak zostaje, podstawa w (0, 1) → **znak się odwraca**.
+5. Sprawdź wynik z dziedziną.
+
+### 0.8 Wartość bezwzględna
+1. Znajdź miejsca zerowe wyrażeń pod |…|.
+2. Podziel oś na przedziały.
+3. W każdym przedziale opuść moduły ze znakiem (+ albo −) i rozwiąż.
+4. **Wynik z przedziału bierz tylko, jeśli do niego należy.** Potem zsumuj wyniki.
+- Szybkie przypadki: |x − a| < b ⟺ a − b < x < a + b; |x − a| > b ⟺ x < a − b lub x > a + b.
 
 ---
 
@@ -83,3 +152,24 @@ Szkielet rozwiązania (punkty są za to):
 3. Potem prawdopodobieństwo i analityczna według schematów wyżej.
 4. Zadania z geometrii: rysunek, oznaczenia, wypisane zależności, nawet bez dokończenia. Punkty cząstkowe są za postęp.
 5. Nie zostawiaj pustych zadań zamkniętych. Zadania kodowane (wpisz cyfry) też zrób, nawet szacując.
+
+## 7. Poniedziałek po próbnej z infy: konkretny plan
+Godziny zakładają koniec matury z infy ok. 12:30. Jeśli kończy się inaczej, przesuń wszystko.
+
+Każdy blok robisz tak: **przeczytaj schemat z sekcji 0 (2–3 min) → zakryj go → 2 zadania z arkuszy CKE (rozszerzenie, np. maj 2024, maj 2025) z danego działu → sprawdź z kluczem**. Liczy się to, czy wiesz, **jak zacząć**. Jeśli po 5 min nie masz pomysłu, zajrzyj do schematu, a nie do rozwiązania.
+
+| Godz. | Co |
+|---|---|
+| 12:30–14:00 | powrót, obiad, odpoczynek, nie myśl o infie |
+| 14:00–15:00 | **0.1 optymalizacja** (2 zadania) + **0.2 styczna/monotoniczność** (1 zadanie) |
+| 15:00–15:10 | przerwa |
+| 15:10–16:10 | **0.3 parametr + Viète** (2 zadania) + **0.4 wielomian/reszta** (1 zadanie) |
+| 16:10–16:50 | **0.5 trygonometria** (1 zadanie) + **0.7/0.8 logarytmy, \|x\|** (1 zadanie) |
+| 16:50–17:10 | przerwa |
+| 17:10–17:50 | **0.6 ciągi** (2 zadania, w tym szereg geometryczny) |
+| 17:50–18:40 | **5. stereometria**: ostrosłup prawidłowy (1 zadanie) + 1 planimetria z tw. cosinusów/sinusów |
+| 18:40–19:15 | kolacja |
+| 19:15–20:30 | **mini-arkusz na czas (75 min)**: 6 zadań mieszanych z jednego arkusza (optymalizacja, parametr, trygonometria, ciąg, prawdopodobieństwo, analityczna) |
+| 20:30–21:00 | sprawdzenie z kluczem, błędy dopisz na kartce „uważaj na…” |
+| 21:00–21:30 | lekko: przeczytaj sekcję 0 jeszcze raz, przygotuj rzeczy na wtorek (dowód, czarny długopis, linijka, cyrkiel, kalkulator prosty) |
+| 22:30 | spać |

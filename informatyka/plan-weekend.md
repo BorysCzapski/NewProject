@@ -58,7 +58,7 @@ Stan po sobocie: Python 2025 zad. 2.1, 2.2, 3.1, 3.2, 3.3 zrobione samodzielnie 
 ## Poniedziałek
 - Rano: 15 min przejrzyj `python-od-zera.md` (punkt 2 i 9) i różnice Access–MySQL.
 - **Próbna z informatyki.**
-- Popołudnie i wieczór: **matematyka 3 h** (stereometria, powtórka tego, co w niedzielę nie wyszło, kilka zadań z arkusza na czas), spać o normalnej porze.
+- Popołudnie i wieczór: **matematyka ok. 5 h**, konkretny plan godzina po godzinie w `../matematyka/plan-i-sciaga-rozszerzenie.md`, sekcja 7. Każdy mocny dział: schemat kroków (sekcja 0) → 2 zadania z arkusza → klucz. Wieczorem mini-arkusz na czas. Spać 22:30.
 - Wtorek: **próbna z matematyki rozszerzonej** (cel 60%).
 
 ## Strategia na samą maturę z informatyki
