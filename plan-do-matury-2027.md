@@ -8,7 +8,7 @@ Daty według harmonogramu CKE na 2027 r. (komunikat z 20.08.2026). Wszystkie egz
 | matematyka **rozszerzona** | wt. 11 maja 2027 | **147** |
 | informatyka **rozszerzona** | pon. 17 maja 2027 | **153** |
 
-To ok. **21 tygodni**. Przy 5–6 godzinach nauki tygodniowo na każdy przedmiot daje to ponad 100 godzin na matmę i ponad 100 na infę. To dużo, jeśli jest **regularnie**.
+To ok. **21 tygodni**. Przy 5–6 godzinach matmy i ok. 4 godzinach infy tygodniowo daje to ponad 100 godzin na matmę i ok. 80 na infę. To dużo, jeśli jest **regularnie**.
 
 ---
 
