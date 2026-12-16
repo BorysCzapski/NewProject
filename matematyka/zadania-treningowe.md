@@ -4,7 +4,7 @@ Robisz **sam**, na kartce. Odpowiedzi są w osobnym pliku: [zadania-treningowe-o
 
 **Karta wzorów CKE** (ta sama co na maturze): https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/Informatory/wybrane_wzory_matematyczne_EM2023.pdf
 
-**Lista 1** to poziom podstawowy (na piątek). **Lista 2** to poziom rozszerzony (na później, do planu z Pazdrą).
+**Obie listy są na poziomie podstawowym** (matura próbna z podstawy).
 
 ---
 
@@ -112,42 +112,42 @@ Pamiętaj o dziedzinie.
 
 ---
 
-# Lista 2: poziom rozszerzony
+# Lista 2: poziom podstawowy
 
 ## 15. Wykazywanie podzielności
 1. Wykaż, że suma trzech kolejnych liczb całkowitych jest podzielna przez 3.
 2. Wykaż, że dla każdej liczby całkowitej n liczba n³ − n jest podzielna przez 6.
 3. Wykaż, że kwadrat dowolnej liczby nieparzystej daje przy dzieleniu przez 8 resztę 1.
-4. Wykaż, że dla każdej liczby całkowitej n liczba n⁵ − n jest podzielna przez 5.
-5. Wykaż, że dla każdej liczby naturalnej n ≥ 1 liczba 7²ⁿ − 1 jest podzielna przez 48.
+4. Wykaż, że dla każdej liczby całkowitej n liczba n² + n jest parzysta.
+5. Wykaż, że suma kwadratów dwóch kolejnych liczb nieparzystych daje przy dzieleniu przez 8 resztę 2.
 
 ## 16. Prawdopodobieństwo
-1. W urnie jest 5 kul białych i 3 czarne. Losujemy jednocześnie 3 kule. Oblicz prawdopodobieństwo, że dokładnie 2 są białe.
-2. Rzucamy 5 razy monetą. Oblicz prawdopodobieństwo, że orzeł wypadnie dokładnie 3 razy.
-3. Rzucamy kostką. Jeśli wypadnie 1 lub 2, losujemy kulę z urny I (3 białe, 2 czarne), w przeciwnym razie z urny II (1 biała, 4 czarne). Oblicz prawdopodobieństwo wylosowania kuli białej.
-4. W sytuacji z zadania 3 wylosowano kulę białą. Oblicz prawdopodobieństwo, że pochodziła z urny I.
+1. Rzucamy dwa razy kostką. Oblicz prawdopodobieństwo, że suma oczek jest nie mniejsza niż 10.
+2. Ze zbioru {1, 2, …, 20} losujemy jedną liczbę. Oblicz prawdopodobieństwo, że jest liczbą pierwszą.
+3. Rzucamy monetą i kostką. Oblicz prawdopodobieństwo, że wypadnie orzeł i parzysta liczba oczek.
+4. Z cyfr 1, 2, 3, 4, 5 tworzymy wszystkie liczby dwucyfrowe o różnych cyfrach i losujemy jedną z nich. Oblicz prawdopodobieństwo, że jest parzysta.
 5. Ze zbioru {1, 2, …, 10} losujemy dwa razy ze zwracaniem po jednej liczbie. Oblicz prawdopodobieństwo, że iloczyn wylosowanych liczb jest parzysty.
 
-## 17. Równania z parametrem i liczba rozwiązań
+## 17. Parametr i liczba rozwiązań
 1. Dla jakich m równanie x² + mx + 4 = 0 ma dwa różne rozwiązania?
-2. Dla jakich m równanie (m − 1)x² + 2x + 1 = 0 ma dokładnie jedno rozwiązanie?
-3. Dla jakich m równanie x² − 2(m + 1)x + m² + 3 = 0 ma dwa różne rozwiązania dodatnie?
-4. Określ liczbę rozwiązań równania |x − 2| = m w zależności od parametru m.
-5. Dla jakich m równanie x² − 4x + m = 0 ma dwa różne rozwiązania x₁, x₂ spełniające x₁² + x₂² = 10?
+2. Dla jakiego m równanie x² − 6x + m = 0 ma dokładnie jedno rozwiązanie?
+3. Ile rozwiązań ma równanie x² − 4x + 5 = 0?
+4. Określ liczbę rozwiązań równania |x − 2| = m w zależności od m (narysuj wykres y = |x − 2|).
+5. Narysuj wykres f(x) = x² − 4. Dla jakich m równanie f(x) = m ma dwa rozwiązania, jedno, a dla jakich żadnego?
 
 ## 18. Funkcja w układzie współrzędnych
 1. Wykres funkcji f(x) = x² przesunięto o 3 jednostki w prawo i 2 w dół. Podaj wzór otrzymanej funkcji.
 2. Wyznacz wzór funkcji liniowej, której wykres przechodzi przez punkty (−1, 5) i (2, −1).
 3. Wyznacz punkty wspólne wykresów y = x² − 1 i y = x + 1.
 4. Wyznacz współrzędne wierzchołka paraboli y = 2x² − 8x + 3.
-5. Wykres funkcji f(x) = 2/x przesunięto o wektor [−1, 3]. Podaj wzór nowej funkcji i równania jej asymptot.
+5. Wyznacz miejsca zerowe i zbiór wartości funkcji f(x) = −(x − 1)² + 4.
 
 ## 19. Ciągi
 1. Ciąg arytmetyczny: a₁ = 3, r = 4. Oblicz a₁₀ i S₁₀.
 2. Ciąg geometryczny: a₁ = 2, q = 3. Oblicz a₅ i S₅.
 3. Liczby x, 6, 2x + 3 tworzą (w tej kolejności) ciąg arytmetyczny. Oblicz x.
 4. Liczby 4, x, 25 tworzą (w tej kolejności) ciąg geometryczny o wyrazach dodatnich. Oblicz x.
-5. Oblicz sumę szeregu geometrycznego: 12 + 6 + 3 + …
+5. W ciągu arytmetycznym a₃ = 7 i a₇ = 19. Oblicz a₁ i r.
 
 ## 20. Planimetria z kątami
 1. W trójkącie ABC ∠A = 50°, ∠B = 70°. Dwusieczna kąta C przecina bok AB w punkcie D. Oblicz ∠ADC.
@@ -166,27 +166,27 @@ Pamiętaj o dziedzinie.
 ## 22. Okrąg opisany i wpisany
 1. Trójkąt prostokątny ma przyprostokątne 6 i 8. Oblicz R i r.
 2. Oblicz R i r dla trójkąta równobocznego o boku 6.
-3. Trójkąt ma boki 5, 5, 6. Oblicz R i r.
+3. Trójkąt ma boki 5, 5, 6. Oblicz jego pole oraz R i r.
 4. Czworokąt ABCD jest opisany na okręgu. AB = 7, BC = 9, CD = 8. Oblicz AD.
-5. Trójkąt ma boki 13, 14, 15. Oblicz jego pole, r i R.
+5. W okrąg o promieniu 4 wpisano kwadrat. Oblicz długość boku kwadratu.
 
-## 23. Trygonometria kąta podwójnego i potrójnego
-1. sin α = 3/5, α jest kątem ostrym. Oblicz sin 2α i cos 2α.
-2. Rozwiąż równanie sin 2x = sin x w przedziale ⟨0, 2π⟩.
-3. Wykaż, że cos 3α = 4cos³α − 3cos α.
-4. Rozwiąż równanie cos 2x + 3 sin x = 2.
-5. sin α = 1/3. Oblicz sin 3α (wzór: sin 3α = 3 sin α − 4 sin³α, możesz go też wyprowadzić).
+## 23. Trygonometria
+1. sin α = 3/5, α jest kątem ostrym. Oblicz cos α i tg α.
+2. tg α = 2, α jest kątem ostrym. Oblicz sin α i cos α.
+3. Oblicz: 2 sin 30° · cos 60° + tg 45°.
+4. Wykaż, że (sin α + cos α)² = 1 + 2 sin α cos α.
+5. Oblicz sin 120° i cos 150°.
 
 ## 24. Środek okręgu
-1. Wyznacz środek i promień okręgu x² + y² − 6x + 4y − 3 = 0.
+1. Podaj środek i promień okręgu (x − 3)² + (y + 2)² = 16.
 2. Napisz równanie okręgu o średnicy AB, A = (−1, 2), B = (5, −6).
-3. Środek okręgu leży na prostej y = x, a okrąg przechodzi przez punkty A = (0, 4) i B = (6, 2). Wyznacz środek i promień.
+3. Okrąg ma środek S = (1, 2) i przechodzi przez A = (4, 6). Oblicz promień i napisz równanie okręgu.
 4. Wyznacz środek i promień okręgu opisanego na trójkącie A = (0, 0), B = (8, 0), C = (0, 6).
-5. Napisz równanie okręgu o środku S = (2, 1) stycznego do prostej 3x + 4y + 5 = 0.
+5. Czy punkt P = (5, 1) leży na okręgu (x − 2)² + (y + 3)² = 25?
 
-## 25. Optymalizacja
+## 25. Optymalizacja (funkcja kwadratowa)
 1. Spośród prostokątów o obwodzie 20 wybierz ten o największym polu.
-2. Suma dwóch liczb dodatnich jest równa 12. Dla jakich liczb iloczyn kwadratu pierwszej i drugiej jest największy?
-3. Pudełko bez pokrywki ma kształt prostopadłościanu o podstawie kwadratowej i objętość 32. Jakie wymiary ma pudełko o najmniejszym polu powierzchni?
-4. Wyznacz największą i najmniejszą wartość funkcji f(x) = x³ − 3x² w przedziale ⟨−1, 3⟩.
-5. Wyznacz punkty paraboli y = x² najbliższe punktowi A = (0, 2) i oblicz tę odległość.
+2. Suma dwóch liczb jest równa 14. Dla jakich liczb suma ich kwadratów jest najmniejsza?
+3. Mamy 40 m siatki. Ogradzamy prostokątny wybieg przy ścianie budynku (siatka tylko na trzech bokach). Jakie wymiary da największe pole?
+4. Oblicz największą wartość funkcji f(x) = −x² + 6x − 5.
+5. Oblicz największą i najmniejszą wartość funkcji f(x) = x² − 4x + 1 w przedziale ⟨0, 5⟩.

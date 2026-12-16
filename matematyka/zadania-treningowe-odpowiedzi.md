@@ -102,42 +102,42 @@ Zaglądaj tu **dopiero po zrobieniu całego zagadnienia**. Zadanie z błędem al
 4. ½ · 8 · 5 · ½ = 10
 5. koło 25π, reszta 100 − 25π
 
-# Lista 2: poziom rozszerzony
+# Lista 2: poziom podstawowy
 
 **15. Podzielność** (szkice dowodów)
 1. (n − 1) + n + (n + 1) = 3n.
 2. n³ − n = (n − 1)n(n + 1): wśród trzech kolejnych liczb jest liczba parzysta i liczba podzielna przez 3.
 3. (2k + 1)² = 4k² + 4k + 1 = 4k(k + 1) + 1, a k(k + 1) jest parzyste, więc 4k(k + 1) dzieli się przez 8.
-4. n⁵ − n = n(n − 1)(n + 1)(n² + 1). Rozpatrz reszty z dzielenia n przez 5: przy reszcie 0, 1, 4 jeden z pierwszych trzech czynników dzieli się przez 5, a przy reszcie 2 lub 3 liczba n² + 1 daje resztę 0 (4 + 1 = 5, 9 + 1 = 10).
-5. 7²ⁿ − 1 = 49ⁿ − 1 = (49 − 1)(49ⁿ⁻¹ + … + 1) = 48 · (…).
+4. n² + n = n(n + 1): jedna z dwóch kolejnych liczb jest parzysta.
+5. (2k + 1)² + (2k + 3)² = 8k² + 16k + 10 = 8(k² + 2k + 1) + 2.
 
 **16. Prawdopodobieństwo**
-1. C(5,2) · C(3,1) / C(8,3) = 30/56 = 15/28
-2. C(5,3) / 2⁵ = 10/32 = 5/16
-3. 1/3 · 3/5 + 2/3 · 1/5 = 1/3
-4. (1/5) / (1/3) = 3/5
+1. 6/36 = 1/6
+2. 8/20 = 2/5 (2, 3, 5, 7, 11, 13, 17, 19)
+3. 3/12 = 1/4
+4. 8/20 = 2/5
 5. 1 − (1/2)² = 3/4
 
 **17. Parametr**
-1. Δ = m² − 16 > 0, więc m ∈ (−∞, −4) ∪ (4, +∞)
-2. m = 1 (równanie liniowe) lub m = 2 (Δ = 0), czyli m ∈ {1, 2}
-3. Δ > 0 daje m > 1, x₁ + x₂ = 2(m + 1) > 0, x₁x₂ = m² + 3 > 0, czyli m ∈ (1, +∞)
-4. m < 0: 0 rozwiązań, m = 0: 1 rozwiązanie, m > 0: 2 rozwiązania
-5. m < 4 (Δ > 0) i 16 − 2m = 10, czyli m = 3
+1. m ∈ (−∞, −4) ∪ (4, +∞)
+2. m = 9
+3. 0 rozwiązań (Δ = −4 < 0)
+4. m < 0: 0, m = 0: 1, m > 0: 2
+5. m > −4: dwa, m = −4: jedno, m < −4: żadnego
 
 **18. Funkcja w układzie**
 1. f(x) = (x − 3)² − 2
 2. y = −2x + 3
 3. (−1, 0) i (2, 3)
 4. W = (2, −5)
-5. g(x) = 2/(x + 1) + 3, asymptoty x = −1 i y = 3
+5. miejsca zerowe −1 i 3, ZW = (−∞, 4⟩
 
 **19. Ciągi**
 1. a₁₀ = 39, S₁₀ = 210
 2. a₅ = 162, S₅ = 242
 3. x = 3
 4. x = 10
-5. 12 / (1 − ½) = 24
+5. r = 3, a₁ = 1
 
 **20. Kąty**
 1. ∠C = 60°, więc ∠ACD = 30° i ∠ADC = 100°
@@ -156,27 +156,27 @@ Zaglądaj tu **dopiero po zrobieniu całego zagadnienia**. Zadanie z błędem al
 **22. Okręgi**
 1. R = 5, r = 2
 2. R = 2√3, r = √3
-3. P = 12, r = 12/8 = 3/2, R = 150/48 = 25/8
+3. P = 12, r = 3/2, R = 25/8
 4. AD = 7 + 8 − 9 = 6
-5. P = 84, r = 4, R = 65/8
+5. przekątna = 8, więc bok = 4√2
 
 **23. Trygonometria**
-1. cos α = 4/5, sin 2α = 24/25, cos 2α = 7/25
-2. sin x (2cos x − 1) = 0, więc x ∈ {0, π/3, π, 5π/3, 2π}
-3. cos(2α + α) = cos 2α cos α − sin 2α sin α, potem cos 2α = 2cos²α − 1, sin 2α = 2 sin α cos α i sin²α = 1 − cos²α
-4. 2sin²x − 3sin x + 1 = 0, czyli sin x = 1 lub sin x = ½: x = π/2 + 2kπ, x = π/6 + 2kπ, x = 5π/6 + 2kπ
-5. 3 · 1/3 − 4 · 1/27 = 23/27
+1. cos α = 4/5, tg α = 3/4
+2. sin α = 2√5/5, cos α = √5/5
+3. 2 · ½ · ½ + 1 = 3/2
+4. (sin α + cos α)² = sin²α + 2 sin α cos α + cos²α, a sin²α + cos²α = 1
+5. sin 120° = √3/2, cos 150° = −√3/2
 
 **24. Środek okręgu**
-1. (x − 3)² + (y + 2)² = 16, S = (3, −2), r = 4
+1. S = (3, −2), r = 4
 2. S = (2, −2), r = 5: (x − 2)² + (y + 2)² = 25
-3. S = (3, 3), r = √10
-4. trójkąt prostokątny, więc S to środek BC = (4, 3), r = 5
-5. r = |6 + 4 + 5| / 5 = 3: (x − 2)² + (y − 1)² = 9
+3. r = 5: (x − 1)² + (y − 2)² = 25
+4. S = (4, 3), r = 5 (środek przeciwprostokątnej BC)
+5. tak: 9 + 16 = 25
 
 **25. Optymalizacja**
 1. kwadrat 5 × 5, pole 25
-2. 8 i 4 (iloczyn 256)
-3. podstawa 4 × 4, wysokość 2, pole 48
-4. max 0 (x = 0 i x = 3), min −4 (x = −1 i x = 2)
-5. punkty (±√(3/2), 3/2), odległość √7/2
+2. 7 i 7 (suma kwadratów 98)
+3. boki prostopadłe do ściany 10 m, bok równoległy 20 m, pole 200 m²
+4. 4 (dla x = 3)
+5. max 6 (x = 5), min −3 (x = 2)
