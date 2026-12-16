@@ -2,6 +2,8 @@
 
 Robisz **sam**, na kartce. Odpowiedzi są w osobnym pliku: [zadania-treningowe-odpowiedzi.md](zadania-treningowe-odpowiedzi.md). Zaglądaj tam dopiero po zrobieniu całego zagadnienia.
 
+**Karta wzorów CKE** (ta sama co na maturze): https://cke.gov.pl/images/_EGZAMIN_MATURALNY_OD_2023/Informatory/wybrane_wzory_matematyczne_EM2023.pdf
+
 **Lista 1** to poziom podstawowy (na piątek). **Lista 2** to poziom rozszerzony (na później, do planu z Pazdrą).
 
 ---
