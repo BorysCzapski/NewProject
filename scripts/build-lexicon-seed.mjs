@@ -235,3 +235,58 @@ on conflict (deck_id, term) do update
 `
 writeFileSync(join(DIR, '03_business_english.sql'), bizSql)
 console.log(`✓ Business English 5–7: ${biz.length} haseł, z wariantami: ${biz.filter((r) => r.alternatives.length).length}`)
+
+// --- Business English: słówka z tekstów (z definicjami po angielsku) ----------
+// Linia: "hasło | warianty | PL | definicja EN | przykład EN | przykład PL".
+const txt = readFileSync(join(DIR, 'business-texts-source.txt'), 'utf8')
+  .split('\n')
+  .map((l) => l.replace(/\r$/, '').trim())
+  .filter((l) => l && !l.startsWith('#'))
+  .map((line, i) => {
+    const parts = line.split('|').map((p) => p.trim())
+    const [term, alts, pl, def, ex, exPl] = parts
+    if (parts.length !== 6 || !term || !pl || !def || !ex || !exPl)
+      throw new Error(`Słówka z tekstów, wpis ${i + 1}: oczekiwano 6 pól: ${line}`)
+    return { rank: i + 1, term, alternatives: alts ? alts.split('/').map((a) => a.trim()).filter(Boolean) : [], pl, def, ex, exPl }
+  })
+if (new Set(txt.map((r) => r.term)).size !== txt.length) throw new Error('Słówka z tekstów: duplikat hasła')
+
+const txtSql = `-- Wygenerowane przez scripts/build-lexicon-seed.mjs — nie edytuj ręcznie.
+-- Talia „Business English: słówka z tekstów” (${txt.length} haseł): pogrubione i trudniejsze
+-- słowa z tekstów jednostek 5–7. Źródło: lexicon/business-texts-source.txt.
+-- Idempotentny: upsert po (deck_id, term), postęp użytkowników zostaje.
+insert into lexicon_decks (slug, title, description, kind, source_name, source_url, order_index)
+values (
+  'business-english-teksty',
+  'Business English: słówka z tekstów',
+  'Sales Forecast, przejęcia firm i usprawnianie działalności — z definicjami po angielsku',
+  'word',
+  'Podręcznik Business English — teksty z jednostek 5–7',
+  '',
+  4
+)
+on conflict (slug) do nothing;
+
+-- unique (deck_id, rank): najpierw odsuwamy rangi, upsert ustawia je na nowo.
+update lexicon_entries
+set rank = rank + 100000
+where deck_id = (select id from lexicon_decks where slug = 'business-english-teksty');
+
+insert into lexicon_entries (deck_id, rank, term, alternatives, translation_pl, definition_en, example, example_pl, enriched_at)
+select d.id, v.rank, v.term, v.alternatives, v.translation_pl, v.definition_en, v.example, v.example_pl, now()
+from lexicon_decks d
+cross join (values
+${txt.map((r) => `  (${r.rank}, ${q(r.term)}, ${r.alternatives.length ? `array[${r.alternatives.map(q).join(', ')}]::text[]` : `array[]::text[]`}, ${q(r.pl)}, ${q(r.def)}, ${q(r.ex)}, ${q(r.exPl)})`).join(',\n')}
+) as v(rank, term, alternatives, translation_pl, definition_en, example, example_pl)
+where d.slug = 'business-english-teksty'
+on conflict (deck_id, term) do update
+  set rank = excluded.rank,
+      alternatives = excluded.alternatives,
+      translation_pl = excluded.translation_pl,
+      definition_en = excluded.definition_en,
+      example = excluded.example,
+      example_pl = excluded.example_pl,
+      enriched_at = coalesce(lexicon_entries.enriched_at, excluded.enriched_at);
+`
+writeFileSync(join(DIR, '04_business_texts.sql'), txtSql)
+console.log(`✓ Business English — słówka z tekstów: ${txt.length} haseł`)

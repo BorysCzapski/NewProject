@@ -7,14 +7,19 @@
 // ============================================================================
 import type { LexiconEntry, UserLevel, VocabularyWord } from "@/lib/types/database";
 
-type EntryLike = Pick<LexiconEntry, "id" | "term" | "translation_pl" | "example">;
+type EntryLike = Pick<LexiconEntry, "id" | "term" | "translation_pl" | "example"> &
+  Partial<Pick<LexiconEntry, "definition_en">>;
 
 /** Hasło ma gotowe tłumaczenie — tylko takie da się ćwiczyć bez AI. */
 export function isPracticeReady(entry: Pick<LexiconEntry, "translation_pl">): boolean {
   return entry.translation_pl.trim().length > 0;
 }
 
-export function entryToWord(entry: EntryLike, deckTitle: string, level: UserLevel): VocabularyWord {
+export function entryToWord(
+  entry: EntryLike,
+  deckTitle: string,
+  level: UserLevel
+): VocabularyWord & { definition_en?: string } {
   return {
     id: entry.id,
     language: "en",
@@ -25,6 +30,8 @@ export function entryToWord(entry: EntryLike, deckTitle: string, level: UserLeve
     word_en: entry.term,
     translation_pl: entry.translation_pl.trim(),
     example_sentence: entry.example.trim() || null,
+    // Definicję pokazują fiszki; słowa wg poziomu jej nie mają.
+    ...(entry.definition_en?.trim() ? { definition_en: entry.definition_en.trim() } : {}),
     // Hasło leksykonu nie niesie daty, a trenery jej nie czytają.
     created_at: "",
   };

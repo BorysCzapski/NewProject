@@ -68,6 +68,10 @@ się mylą. Postęp pisowni jest w **osobnej** tabeli (`lexicon_spelling_progres
 w znaczeniach — znać słowo to nie to samo co umieć je napisać. Ćwiczy tylko słowa, które mają już
 polskie tłumaczenie, i nie woła AI.
 
+Talia „Business English: słówka z tekstów” (`business-texts-source.txt` → `04_business_texts.sql`)
+zbiera pogrubione i trudniejsze słowa z tych samych tekstów, z definicją po angielsku
+(`definition_en`, widoczną na odwrocie fiszki).
+
 **Trening fiszek** (`/jezyki/nauka/trening-fiszki`) — tylko dla angielskiego: widzisz **polskie** słowo i
 **wpisujesz angielskie** (aktywne przypominanie, trudniejsze niż odwracanie fiszki). Przyjmuje hasło
 główne i każdy wariant (`staircase` / `stairwell`, `pavement` / `sidewalk`), także oba naraz przez
