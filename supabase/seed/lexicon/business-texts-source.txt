@@ -1,0 +1,92 @@
+# Business English — słówka z tekstów jednostek 5–7 (zdjęcia od użytkownika): pogrubione + trudniejsze.
+# Format: hasło | warianty (po "/") | tłumaczenie PL | definicja EN | przykład EN | przykład PL
+# Definicje i tłumaczenia są nasze; przykłady to zdania z tekstów (część skrócona).
+
+# --- Sales Forecast: pogrubione ---
+sales forecast | | prognoza sprzedaży | a calculation of how much a company expects to sell | This report presents our sales forecast for the fourth quarter. | Ten raport przedstawia naszą prognozę sprzedaży na czwarty kwartał.
+volume | sales volume | wolumen, wielkość sprzedaży | the total amount of something that is sold or produced | We will increase total sales by 24% over the current volume. | Zwiększymy łączną sprzedaż o 24% w stosunku do obecnego wolumenu.
+predict | | przewidywać | to say what you think will happen in the future | We predict the largest increase will come in the small engines division. | Przewidujemy największy wzrost w dziale małych silników.
+expect | | spodziewać się | to think that something will probably happen | We expect sales of small motors to show above average increases. | Spodziewamy się ponadprzeciętnego wzrostu sprzedaży małych silników.
+comparison | | porównanie | looking at two or more things to see how they are similar or different | Sales are higher in comparison with past sales. | Sprzedaż jest wyższa w porównaniu z poprzednią.
+past sales | | dotychczasowa sprzedaż | the amount a company sold in earlier periods | We compare this quarter with past sales. | Porównujemy ten kwartał z dotychczasową sprzedażą.
+seasonal trend | | trend sezonowy | a change that happens at the same time every year | The drop appears to be, in part, a seasonal trend. | Spadek wydaje się częściowo trendem sezonowym.
+estimate | | szacować | to guess an amount or value using the information you have | We estimate a 25% decline for the fourth quarter. | Szacujemy 25% spadek w czwartym kwartale.
+factor | | czynnik | one of the things that causes or influences a result | Another factor affecting the division is increasing competition. | Kolejnym czynnikiem wpływającym na dział jest rosnąca konkurencja.
+competition | | konkurencja | a situation in which companies try to win the same customers | There is increasing competition with Dorsey Marine. | Konkurencja ze strony Dorsey Marine rośnie.
+contract | contracts | kontrakt, umowa | a formal written agreement that is protected by law | They outbid us on several contracts. | Przebili nasze oferty przy kilku kontraktach.
+existing | | obecny, dotychczasowy | present or being used now | Strong sales with our existing clients will support this division. | Silna sprzedaż wśród obecnych klientów wesprze ten dział.
+pricing policy | | polityka cenowa | the rules a company follows when it sets prices | We advise a review of the company's pricing policy. | Zalecamy przegląd polityki cenowej firmy.
+
+# --- Sales Forecast: trudniejsze ---
+conclude | | wywnioskować, stwierdzić | to decide that something is true after studying the facts | We conclude that the company will be able to increase sales. | Stwierdzamy, że firma będzie w stanie zwiększyć sprzedaż.
+current | | obecny, bieżący | happening or existing now | Total sales will grow over the current volume. | Łączna sprzedaż wzrośnie ponad obecny poziom.
+largely | | w dużej mierze | mostly; mainly | This is largely due to the recent release of the new engine. | To w dużej mierze zasługa niedawnej premiery nowego silnika.
+due to | | z powodu, dzięki | because of | The increase is due to the new engine. | Wzrost wynika z nowego silnika.
+release | | premiera, wprowadzenie na rynek | the act of making a new product available | The recent release of the MC-19 engine helped sales. | Niedawna premiera silnika MC-19 pomogła sprzedaży.
+demand | | popyt | the desire of customers to buy a product | The engine remains in high demand. | Silnik nadal cieszy się dużym popytem.
+steady | | stabilny | not changing much | Sales of other engines remain steady. | Sprzedaż pozostałych silników pozostaje stabilna.
+above average | above-average | powyżej średniej | higher than the usual level | Replacement parts will show above average increases. | Części zamienne odnotują ponadprzeciętne wzrosty.
+replacement parts | | części zamienne | new parts used instead of broken or old ones | We expect higher sales of replacement parts. | Spodziewamy się większej sprzedaży części zamiennych.
+drop | | spadać | to become lower or less | Sales are likely to continue to drop. | Sprzedaż prawdopodobnie nadal będzie spadać.
+decline | | spadek | a decrease in amount or quality | We estimate a 25% decline. | Szacujemy 25% spadek.
+affect | | wpływać na | to cause a change in something | Competition is affecting the marine division. | Konkurencja wpływa na dział morski.
+outbid | | przebić ofertę | to offer a better price than another company | They outbid us on several contracts. | Przebili nasze oferty przy kilku kontraktach.
+advise | | doradzać, zalecać | to tell someone what you think they should do | We advise a review of the pricing policy. | Zalecamy przegląd polityki cenowej.
+across the board | | we wszystkich obszarach | affecting everyone or everything | We should review prices across the board. | Powinniśmy przejrzeć ceny we wszystkich obszarach.
+
+# --- Takeover: pogrubione ---
+takeover | | przejęcie | when one company gets control of another | People were surprised at the takeover of an auto parts maker. | Przejęcie producenta części samochodowych zaskoczyło ludzi.
+bid | | oferta kupna | an offer to pay a price for something, especially a company | The corporation made a successful bid for the buyout. | Korporacja złożyła zwycięską ofertę wykupu.
+buyout | | wykup firmy | buying all or most of a company to control it | NexiCorp could not complete the buyout. | NexiCorp nie zdołał sfinalizować wykupu.
+target | | cel przejęcia | a company that another company wants to buy | For months, WM was the target of another corporation. | Przez miesiące WM była celem innej korporacji.
+hostile takeover | | wrogie przejęcie | a takeover that the company's directors do not want | Managers planned to quit if the hostile takeover was successful. | Menedżerowie chcieli odejść, gdyby wrogie przejęcie się powiodło.
+tender offer | | publiczne wezwanie do sprzedaży akcji | a public offer to buy shareholders' shares at a set price | Neilson-Williams made its own tender offer. | Neilson-Williams złożyło własne wezwanie.
+white knight | | biały rycerz | a friendly company that saves another from a hostile takeover | Many hailed the company as a white knight. | Wielu okrzyknęło firmę białym rycerzem.
+divestment | divestiture | zbycie aktywów | selling part of a company or its assets | Officials announced plans for divestment. | Władze ogłosiły plany zbycia części firmy.
+offer | | oferta | a statement that you are willing to pay or give something | Several larger corporations have made offers. | Kilka większych korporacji złożyło oferty.
+friendly takeover | friendly take over | przyjazne przejęcie | a takeover that the company's directors agree to | The board considers this a friendly takeover. | Zarząd uważa to za przyjazne przejęcie.
+parent company | | spółka matka | a company that owns or controls another company | WM is pleased to accept its new parent company. | WM chętnie przyjmuje nową spółkę matkę.
+
+# --- Takeover: trudniejsze ---
+acquire | | nabyć, przejąć | to buy or get something, especially a company | Neilson-Williams acquires Western Manufacturing. | Neilson-Williams przejmuje Western Manufacturing.
+spokesperson | | rzecznik prasowy | a person who speaks officially for an organization | A spokesperson for WM commented on the deal. | Rzecznik WM skomentował transakcję.
+board of directors | | zarząd, rada dyrektorów | the group of people who control a company | The board of directors objected to the offer. | Rada dyrektorów sprzeciwiła się ofercie.
+object to | | sprzeciwiać się | to say that you disagree with something | They objected to unethical business practices. | Sprzeciwili się nieetycznym praktykom.
+unethical | | nieetyczny | not morally acceptable | The board objected to NexiCorp's unethical practices. | Zarząd sprzeciwił się nieetycznym praktykom NexiCorp.
+intention | | zamiar | something that you plan to do | Managers announced intentions to quit. | Menedżerowie ogłosili zamiar odejścia.
+majority | | większość | more than half of a group | The majority of the team wanted to quit. | Większość zespołu chciała odejść.
+step in | | wkroczyć, interweniować | to get involved in order to help or stop something | Neilson-Williams stepped in and made its own offer. | Neilson-Williams wkroczyło i złożyło własną ofertę.
+hail | | okrzyknąć | to praise someone publicly as something good | Many hailed them as a white knight. | Wielu okrzyknęło ich białym rycerzem.
+prevent | | zapobiec | to stop something from happening | They wanted to prevent the company from going bankrupt. | Chcieli zapobiec bankructwu firmy.
+go bankrupt | | zbankrutować | to be unable to pay your debts and have to close or restructure | The company was close to going bankrupt. | Firma była bliska bankructwa.
+aggressive | | agresywny | very forceful in trying to get what you want | None of the offers were as aggressive. | Żadna oferta nie była tak agresywna.
+
+# --- Operations: pogrubione ---
+operations | | działalność operacyjna | the everyday activities of a business | I have reviewed your operations. | Przejrzałem waszą działalność operacyjną.
+control | | kontrola | the power to manage or direct something | You need better control over your operations. | Potrzebujecie lepszej kontroli nad działalnością.
+efficiency | | wydajność | doing something well without wasting time, money or energy | My suggestions will increase efficiency. | Moje sugestie zwiększą wydajność.
+strategy | | strategia | a plan for achieving a goal | You should change your strategy regarding raw materials. | Powinniście zmienić strategię dotyczącą surowców.
+storage | | magazynowanie | keeping goods somewhere until they are needed | You spend 12% of your budget on storage. | Wydajecie 12% budżetu na magazynowanie.
+just-in-time approach | just in time approach/just-in-time | podejście just-in-time (dostawy na czas) | getting materials only when they are needed for production | A just-in-time approach would reduce costs. | Podejście just-in-time obniżyłoby koszty.
+minimize | minimise | zminimalizować | to make something as small as possible | That would minimize the space used for inventory. | To zminimalizowałoby miejsce na zapasy.
+inventory management | | zarządzanie zapasami | controlling what goods are in stock and where they are | You need a new inventory management system. | Potrzebujecie nowego systemu zarządzania zapasami.
+supply chain | | łańcuch dostaw | all the steps that move a product from materials to customer | You can see where each part is in the supply chain. | Widać, gdzie w łańcuchu dostaw jest każda część.
+quality control | | kontrola jakości | checking that products meet the required standard | Your quality control process is pretty thorough. | Wasz proces kontroli jakości jest dość dokładny.
+strategic business unit | | strategiczna jednostka biznesowa | a separate part of a company with its own products and goals | Start a strategic business unit for windmills. | Załóżcie strategiczną jednostkę biznesową od wiatraków.
+break-even point | breakeven point/break even point | próg rentowności | the moment when income equals costs | The unit may take years to reach a break-even point. | Jednostka może latami dochodzić do progu rentowności.
+
+# --- Operations: trudniejsze ---
+review | | przejrzeć, przeanalizować | to examine something carefully to judge or improve it | After reviewing your operations, I have suggestions. | Po przejrzeniu waszej działalności mam sugestie.
+regarding | | dotyczący, w sprawie | about; on the subject of | Change your strategy regarding raw materials. | Zmieńcie strategię dotyczącą surowców.
+raw materials | | surowce | the basic materials used to make products | Keep fewer raw materials in storage. | Trzymajcie mniej surowców w magazynie.
+reduce | | obniżyć, zmniejszyć | to make something smaller or less | You could reduce this cost by up to 90%. | Moglibyście obniżyć ten koszt nawet o 90%.
+adopt | | przyjąć, wdrożyć | to start using a new method or idea | You could save money if you adopted this approach. | Moglibyście oszczędzić, wdrażając to podejście.
+maintain | | utrzymywać | to keep something at the same level or in good condition | Space is used for maintaining inventory. | Miejsce służy do utrzymywania zapasów.
+entail | | wiązać się z, wymagać | to involve something as a necessary part | This would entail a new system. | To wiązałoby się z nowym systemem.
+thorough | | dokładny, gruntowny | careful and including every detail | The process is pretty thorough. | Proces jest dość dokładny.
+dissatisfied | | niezadowolony | not happy or pleased with something | We got reports from dissatisfied customers. | Dostaliśmy skargi od niezadowolonych klientów.
+revise | | zrewidować, poprawić | to change something in order to improve it | Revise your processes to prevent complaints. | Poprawcie procesy, by uniknąć skarg.
+complaint | | skarga, reklamacja | a statement that you are not satisfied with something | We want to prevent similar future complaints. | Chcemy zapobiec podobnym skargom w przyszłości.
+primarily | | przede wszystkim | mainly | Your business primarily supplies turbines. | Wasza firma dostarcza przede wszystkim turbiny.
+manufacturer | | producent | a company that makes goods in large quantities | You supply windmill manufacturers. | Zaopatrujecie producentów wiatraków.
+substantially | | znacząco | by a large amount | This could increase your profits substantially. | To mogłoby znacząco zwiększyć wasze zyski.

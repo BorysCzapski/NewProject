@@ -13,7 +13,13 @@ import type { VocabularyWord } from "@/lib/types/database";
 
 const noProgress = () => {};
 
-export function DeckFlashcards({ words, backHref }: { words: VocabularyWord[]; backHref: string }) {
+export function DeckFlashcards({
+  words,
+  backHref,
+}: {
+  words: (VocabularyWord & { definition_en?: string })[];
+  backHref: string;
+}) {
   return <FlashcardTrainer words={words} backHref={backHref} onAnswer={noProgress} />;
 }
 

@@ -16,9 +16,11 @@ import { cn } from "@/lib/utils";
 import type { VocabularyWord } from "@/lib/types/database";
 import { recordVocabularyAnswer, finishFlashcardSession } from "@/lib/vocabulary/actions";
 
+type TrainerWord = VocabularyWord & { definition_en?: string };
+
 interface QueueItem {
   uid: string;
-  word: VocabularyWord;
+  word: TrainerWord;
 }
 
 const SESSION_TARGET = 10;
@@ -28,7 +30,7 @@ export function FlashcardTrainer({
   backHref,
   onAnswer = recordVocabularyAnswer,
 }: {
-  words: VocabularyWord[];
+  words: TrainerWord[];
   /** When the session was started from a learning-path stage, links back to it. */
   backHref?: string;
   /** Overrides how a review is recorded — e.g. Podręcznik words aren't rows in
@@ -121,7 +123,7 @@ export function FlashcardTrainer({
       {/* key: każda karta montuje się od nowa, od strony przodu. Bez tego po odpowiedzi
           karta obracała się z powrotem (0,5 s), już z TREŚCIĄ NASTĘPNEGO słowa, więc w
           trakcie obrotu było widać jego tłumaczenie. */}
-      <div key={current.uid} className="flip-card-scene h-72 w-full animate-fade-up" onClick={() => setFlipped((f) => !f)}>
+      <div key={current.uid} className="flip-card-scene h-80 w-full animate-fade-up" onClick={() => setFlipped((f) => !f)}>
         <div className={cn("flip-card relative h-full w-full cursor-pointer", flipped && "is-flipped")}>
           <Card className="flip-card-face absolute inset-0 flex flex-col items-center justify-center gap-3 text-center">
             <Badge>{current.word.category}</Badge>
@@ -130,6 +132,9 @@ export function FlashcardTrainer({
           </Card>
           <Card className="flip-card-face flip-card-face-back absolute inset-0 flex flex-col items-center justify-center gap-3 bg-primary-soft p-6 text-center">
             <p className="text-2xl font-bold text-foreground">{current.word.translation_pl}</p>
+            {current.word.definition_en && (
+              <p className="text-sm leading-snug text-foreground">{current.word.definition_en}</p>
+            )}
             {current.word.example_sentence && (
               <p className="text-sm italic text-foreground-muted">{current.word.example_sentence}</p>
             )}
