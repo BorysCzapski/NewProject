@@ -49,12 +49,12 @@ na pudełkach Leitnera plus 10 nowych haseł w kolejności listy. Źródła są 
 tłumaczenie, przykład i wskazówkę dopisuje AI (`lib/lexicon/enrich.ts`) przy pierwszym użyciu hasła
 i zapisuje w bazie. Schemat: `0032_lexicon.sql`, `0033_lexicon_definitions.sql`; dane:
 `supabase/seed/lexicon/` (surowe listy `.txt` + `node scripts/build-lexicon-seed.mjs` generuje SQL).
-Talia **„Business English: jednostki 5–7"** (62 hasła: Sales Forecasts, Controlling Operations, Business
-Relationships) pochodzi ze zdjęć stron podręcznika — `supabase/seed/lexicon/business-english-source.txt`
-(`hasło | warianty | tłumaczenie | przykład EN | przykład PL`) → `03_business_english.sql` tym samym skryptem.
-Ma gotowe tłumaczenia i przykłady (bez AI), więc od razu działa we wszystkich trzech trybach: Codzienne,
-Pisownia i Trening fiszek. Wgranie: `node scripts/db.mjs sql supabase/seed/lexicon/03_business_english.sql`
-(idempotentne; wymaga migracji `0037`).
+Talie **„Business English: dział 5 / 6 / 7"** (Sales Forecasts 28, Controlling Operations 26,
+Business Relationships 23) to pogrubione i trudniejsze słowa z tekstów podręcznika (zdjęcia stron), z
+tłumaczeniem, definicją po angielsku (`definition_en`, na odwrocie fiszki) i przykładem. Źródło:
+`supabase/seed/lexicon/business-texts-source.txt` (nagłówek `# UNIT n` zaczyna dział) →
+`03_business_english.sql` tym samym skryptem. Wgranie:
+`node scripts/db.mjs sql supabase/seed/lexicon/03_business_english.sql` (idempotentne).
 W Maturze dwa działy: „100 najważniejszych słówek" (`supabase/seed/matura/18_vocab_top100.sql`) i „Phrasal verbs" (41 haseł z przykładami, `19_vocab_phrasal_verbs.sql`, generowany z `phrasal-verbs-source.txt` tym samym skryptem).
 
 **Pisownia** (`/jezyki/nauka/pisownia`) — tylko dla angielskiego: widzisz polskie znaczenie i słowo z
@@ -67,10 +67,6 @@ tekstu w nawiasach ani `sth`/`sb`; woli podwójne spółgłoski i skupiska samog
 się mylą. Postęp pisowni jest w **osobnej** tabeli (`lexicon_spelling_progress`, `0036`) od postępu
 w znaczeniach — znać słowo to nie to samo co umieć je napisać. Ćwiczy tylko słowa, które mają już
 polskie tłumaczenie, i nie woła AI.
-
-Talia „Business English: słówka z tekstów” (`business-texts-source.txt` → `04_business_texts.sql`)
-zbiera pogrubione i trudniejsze słowa z tych samych tekstów, z definicją po angielsku
-(`definition_en`, widoczną na odwrocie fiszki).
 
 **Trening fiszek** (`/jezyki/nauka/trening-fiszki`) — tylko dla angielskiego: widzisz **polskie** słowo i
 **wpisujesz angielskie** (aktywne przypominanie, trudniejsze niż odwracanie fiszki). Przyjmuje hasło
