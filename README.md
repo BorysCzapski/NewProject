@@ -55,6 +55,9 @@ tłumaczeniem, definicją po angielsku (`definition_en`, na odwrocie fiszki) i p
 `supabase/seed/lexicon/business-texts-source.txt` (nagłówek `# UNIT n` zaczyna dział) →
 `03_business_english.sql` tym samym skryptem. Wgranie:
 `node scripts/db.mjs sql supabase/seed/lexicon/03_business_english.sql` (idempotentne).
+Osobna talia i kategoria **„Business English: ćwiczenia"** to słówka z Vocabulary i Word Bank tych
+samych działów (`business-english-source.txt` → `04_business_exercises.sql`). Kategorie w menu Fiszek:
+`lib/fiszki/categories.ts`.
 W Maturze dwa działy: „100 najważniejszych słówek" (`supabase/seed/matura/18_vocab_top100.sql`) i „Phrasal verbs" (41 haseł z przykładami, `19_vocab_phrasal_verbs.sql`, generowany z `phrasal-verbs-source.txt` tym samym skryptem).
 
 **Pisownia** (`/jezyki/nauka/pisownia`) — tylko dla angielskiego: widzisz polskie znaczenie i słowo z

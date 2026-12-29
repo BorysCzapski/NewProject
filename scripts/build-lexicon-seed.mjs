@@ -244,3 +244,66 @@ commit;
 `
 )
 console.log(`✓ Business English: ${units.map((u) => `dział ${u.number} — ${u.rows.length}`).join(', ')}`)
+
+// --- Business English: słówka z ćwiczeń (Vocabulary, Word Bank), działy 5–7 ---
+// Linia: "hasło | warianty | PL | przykład EN | przykład PL". Osobna talia i
+// osobna kategoria w menu Fiszek (lib/fiszki/categories.ts).
+const exercises = readFileSync(join(DIR, 'business-english-source.txt'), 'utf8')
+  .split('\n')
+  .map((l) => l.trim())
+  .filter((l) => l && !l.startsWith('#'))
+  .map((line, i) => {
+    const parts = line.split('|').map((p) => p.trim())
+    const [term, alts, pl, ex, exPl] = parts
+    if (parts.length !== 5 || !term || !pl || !ex || !exPl)
+      throw new Error(`Słówka z ćwiczeń: oczekiwano 5 pól: ${line}`)
+    return { rank: i + 1, term, alternatives: alts ? alts.split('/').map((a) => a.trim()).filter(Boolean) : [], pl, ex, exPl }
+  })
+if (new Set(exercises.map((r) => r.term)).size !== exercises.length) throw new Error('Słówka z ćwiczeń: duplikat hasła')
+
+// Nowej talii oddajemy postęp tych samych słów z talii działów (tylko tam, gdzie
+// jeszcze go nie ma).
+const copy = (table) => `insert into ${table} (user_id, entry_id, box, correct_count, incorrect_count, status, last_reviewed_at, next_review_at)
+select p.user_id, n.id, p.box, p.correct_count, p.incorrect_count, p.status, p.last_reviewed_at, p.next_review_at
+from ${table} p
+join lexicon_entries o on o.id = p.entry_id
+join lexicon_decks od on od.id = o.deck_id and od.slug like 'business-english-unit-%'
+join lexicon_entries n on n.term = case o.term when 'contract' then 'contracts' else o.term end
+join lexicon_decks nd on nd.id = n.deck_id and nd.slug = 'business-english-cwiczenia'
+on conflict (user_id, entry_id) do nothing;
+`
+
+writeFileSync(
+  join(DIR, '04_business_exercises.sql'),
+  `-- Wygenerowane przez scripts/build-lexicon-seed.mjs — nie edytuj ręcznie.
+-- Talia „Business English: słówka z ćwiczeń” (${exercises.length} haseł).
+-- Źródło: lexicon/business-english-source.txt. Idempotentny.
+begin;
+
+insert into lexicon_decks (slug, title, description, kind, source_name, source_url, order_index)
+values ('business-english-cwiczenia', 'Business English: słówka z ćwiczeń',
+  'Vocabulary i Word Bank z działów 5–7', 'word', 'Podręcznik Business English — działy 5, 6, 7', '', 6)
+on conflict (slug) do nothing;
+
+update lexicon_entries set rank = rank + 100000
+where deck_id = (select id from lexicon_decks where slug = 'business-english-cwiczenia');
+
+insert into lexicon_entries (deck_id, rank, term, alternatives, translation_pl, example, example_pl, enriched_at)
+select d.id, v.rank, v.term, v.alternatives, v.translation_pl, v.example, v.example_pl, now()
+from lexicon_decks d
+cross join (values
+${exercises.map((r) => `  (${r.rank}, ${q(r.term)}, ${r.alternatives.length ? `array[${r.alternatives.map(q).join(', ')}]::text[]` : `array[]::text[]`}, ${q(r.pl)}, ${q(r.ex)}, ${q(r.exPl)})`).join(',\n')}
+) as v(rank, term, alternatives, translation_pl, example, example_pl)
+where d.slug = 'business-english-cwiczenia'
+on conflict (deck_id, term) do update
+  set rank = excluded.rank,
+      alternatives = excluded.alternatives,
+      translation_pl = excluded.translation_pl,
+      example = excluded.example,
+      example_pl = excluded.example_pl;
+
+${['lexicon_progress', 'lexicon_spelling_progress', 'lexicon_recall_progress'].map(copy).join('\n')}
+commit;
+`
+)
+console.log(`✓ Business English — słówka z ćwiczeń: ${exercises.length} haseł`)
